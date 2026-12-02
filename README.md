@@ -4,7 +4,7 @@
 
 ## Trending repositories
 
-[![Star History Chart](https://api.star-history.com/svg?repos=xyproto/orbiton,xyproto/wallutils,xyproto/png2svg,xyproto/algernon,xyproto/sdl2-examples,xyproto/permissions2,xyproto/setconf,xyproto/tinyhat&type=Date)](https://star-history.com/#xyproto/orbiton&xyproto/wallutils&xyproto/png2svg&xyproto/algernon&xyproto/sdl2-examples&xyproto/permissions2&xyproto/setconf&xyproto/tinyhat&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xyproto/orbiton,xyproto/wallutils,xyproto/png2svg,xyproto/algernon,xyproto/sdl2-examples,xyproto/setconf,xyproto/tinyhat&type=Date)](https://star-history.com/#xyproto/orbiton&xyproto/wallutils&xyproto/png2svg&xyproto/algernon&xyproto/sdl2-examples&xyproto/setconf&xyproto/tinyhat&Date)
 
 ## Projects that have been picked up by Linux distros or other operating systems
 
